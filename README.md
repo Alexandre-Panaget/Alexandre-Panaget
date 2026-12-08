@@ -5,15 +5,15 @@
 ## Languages and Frameworks
 
 ***Languages***
-- Python
-- Java
-- JavaScript
-- C++
-- C
-- Assembly x86
-- HTML/CSS
-- Posix Compliant Shell
-- Splunk
+- Python 🐍
+- Java ☕
+- JavaScript ⚛️
+- C++ ✈️
+- C 🖥️
+- Assembly x86 🔌
+- HTML/CSS 🖌️
+- Posix Compliant Shell 😎
+- Splunk 👮‍♂️
 
 ***Frameworks and Libraries***
 - Flutter
