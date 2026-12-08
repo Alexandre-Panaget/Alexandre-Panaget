@@ -21,6 +21,10 @@
 - Python : Numpy/Panda/Scikit-Learn 🪄
 - Godot / Unreal Engine 5.6 🎮
 
+## Projects
+
+None
+
 <!--
 **Alexandre-Panaget/Alexandre-Panaget** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
