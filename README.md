@@ -1,4 +1,22 @@
-## Hi there 👋
+## Presentation 
+
+4th year Engineer Student at ESIR, Rennes, France
+
+## Languages and Framework
+
+<u>Language</u>
+- Python
+- Java
+- JavaScript
+- C++
+- C
+- Assembly x86
+
+<u>Framework and Libraries</u>
+- Flutter
+- React and React Native
+- Python : Numpy/Panda/Scikit-Learn
+- Godot / Unreal Engine 5.6
 
 <!--
 **Alexandre-Panaget/Alexandre-Panaget** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
