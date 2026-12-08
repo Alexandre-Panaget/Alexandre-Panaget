@@ -8,7 +8,7 @@
 - Python 🐍
 - Java ☕
 - JavaScript ⚛️
-- C++ ✈️
+- C++ 🐆
 - C 🖥️
 - Assembly x86 🔌
 - HTML/CSS 🖌️
