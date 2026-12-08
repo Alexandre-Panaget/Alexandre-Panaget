@@ -1,6 +1,6 @@
 ## Presentation 
 
-4th year Engineer Student at ESIR, Rennes, France
+4th year Engineer Student at ESIR, Rennes, France :France:
 
 ## Languages and Framework
 
