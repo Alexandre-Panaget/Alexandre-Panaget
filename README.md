@@ -4,7 +4,7 @@
 
 ## Languages and Framework
 
-<u>Language</u>
+***Language***
 - Python
 - Java
 - JavaScript
@@ -13,7 +13,7 @@
 - Assembly x86
 - HTML/CSS
 
-<u>Framework and Libraries</u>
+***Framework and Libraries***
 - Flutter
 - React and React Native
 - Python : Numpy/Panda/Scikit-Learn
