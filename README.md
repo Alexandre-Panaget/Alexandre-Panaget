@@ -11,6 +11,7 @@
 - C++
 - C
 - Assembly x86
+- HTML/CSS
 
 <u>Framework and Libraries</u>
 - Flutter
