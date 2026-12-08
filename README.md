@@ -4,7 +4,7 @@
 
 ## Languages and Framework
 
-***Language***
+***Languages***
 - Python
 - Java
 - JavaScript
