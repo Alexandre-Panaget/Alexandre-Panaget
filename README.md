@@ -16,10 +16,10 @@
 - Splunk 👮‍♂️
 
 ***Frameworks and Libraries***
-- Flutter
-- React and React Native
-- Python : Numpy/Panda/Scikit-Learn
-- Godot / Unreal Engine 5.6
+- Flutter 📱
+- React and React Native 🌟
+- Python : Numpy/Panda/Scikit-Learn 🪄
+- Godot / Unreal Engine 5.6 🎮
 
 <!--
 **Alexandre-Panaget/Alexandre-Panaget** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
