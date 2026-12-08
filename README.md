@@ -2,7 +2,7 @@
 
 4th year Engineer Student at ESIR, Rennes, France 🇫🇷
 
-## Languages and Framework
+## Languages and Frameworks
 
 ***Languages***
 - Python
@@ -13,7 +13,7 @@
 - Assembly x86
 - HTML/CSS
 
-***Framework and Libraries***
+***Frameworks and Libraries***
 - Flutter
 - React and React Native
 - Python : Numpy/Panda/Scikit-Learn
